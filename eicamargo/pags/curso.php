@@ -1,6 +1,8 @@
 <?php
 include '../php/sessao.php';
 include '../php/conexao.php';
+include_once '../php/moderador.php';
+$podeModerar = ehModerador($pdo, $_SESSION['usuario_id'] ?? 0);
 
 // Curso do usuário logado
 $cursoIdUsuario = $_SESSION['curso_id'] ?? ($_SESSION['usuario']['curso_id'] ?? 0);
@@ -15,12 +17,12 @@ if ($podeEscolherCurso) {
     $linhasCursos = $pdo->query("SELECT * FROM cursos ORDER BY id ASC")->fetchAll(PDO::FETCH_ASSOC);
     foreach ($linhasCursos as $r) {
         $listaCursos[] = [
-            'id'   => (int)$r['id'],
+            'id' => (int) $r['id'],
             'nome' => $r['nome'] ?? $r['nome_curso'] ?? $r['titulo'] ?? $r['curso'] ?? ('Curso ' . $r['id'])
         ];
     }
 
-    $pedido = (int)($_GET['curso_id'] ?? 0);
+    $pedido = (int) ($_GET['curso_id'] ?? 0);
     if ($pedido > 0 && in_array($pedido, array_column($listaCursos, 'id'), true)) {
         $cursoExibido = $pedido;
     }
@@ -104,7 +106,8 @@ $comunicadosCurso = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <!-- FEED CENTRAL (APENAS COMUNICADOS DO CURSO) -->
         <main class="feed">
 
-            <div class="top-feed" style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+            <div class="top-feed"
+                style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
                 <h2>Comunicados do Curso</h2>
 
                 <?php if ($podeEscolherCurso && !empty($listaCursos)): ?>
@@ -112,7 +115,7 @@ $comunicadosCurso = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     <select onchange="window.location.href='curso.php?curso_id=' + this.value"
                         style="padding: 8px 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; background: #fff; max-width: 280px;">
                         <?php foreach ($listaCursos as $c): ?>
-                            <option value="<?php echo $c['id']; ?>" <?php echo ((int)$c['id'] === (int)$cursoExibido) ? 'selected' : ''; ?>>
+                            <option value="<?php echo $c['id']; ?>" <?php echo ((int) $c['id'] === (int) $cursoExibido) ? 'selected' : ''; ?>>
                                 <?php echo htmlspecialchars($c['nome']); ?>
                             </option>
                         <?php endforeach; ?>
@@ -141,13 +144,21 @@ $comunicadosCurso = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
                             <div class="card-comunicado-footer">
                                 <!-- Clicar no autor abre o perfil dele -->
-                                <a class="autor-info" href="perfil.php?id=<?php echo (int)$item['usuario_id']; ?>"
+                                <a class="autor-info" href="perfil.php?id=<?php echo (int) $item['usuario_id']; ?>"
                                     title="Ver perfil" style="text-decoration: none; color: inherit;">
                                     <span class="avatar-mini"
                                         style="background-image: url('../uploads/<?php echo !empty($item['autor_foto']) ? htmlspecialchars($item['autor_foto']) : 'default.png'; ?>'); background-size: cover; background-position: center;"></span>
                                     <span
                                         class="autor-nome"><?php echo htmlspecialchars($item['autor_nome'] ?? $item['nome'] ?? 'Coordenação'); ?></span>
                                 </a>
+
+                                <?php if ($podeModerar || (int) $item['usuario_id'] === (int) $_SESSION['usuario_id']): ?>
+                                    <button type="button" class="btn-apagar-comunicado" data-id="<?php echo (int) $item['id']; ?>"
+                                        title="Apagar comunicado"
+                                        style="margin-left:auto; background:none; border:none; color:#8c8c8c; cursor:pointer; font-size:16px;">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                <?php endif; ?>
                             </div>
                         </div>
                     <?php endforeach; ?>
@@ -169,6 +180,7 @@ $comunicadosCurso = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
     <script src="../js/jscomunicados/curso.js?v=<?php echo time(); ?>"></script>
     <script src="../js/rodape-perfil.js"></script>
+    <script src="../js/jscomunicados/apagar.js"></script>
 </body>
 
 </html>

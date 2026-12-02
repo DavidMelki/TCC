@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Tempo de geração: 02/12/2026 às 02:24
+-- Tempo de geração: 02/12/2026 às 15:24
 -- Versão do servidor: 10.4.32-MariaDB
 -- Versão do PHP: 8.2.12
 
@@ -66,7 +66,10 @@ CREATE TABLE `comunicados` (
 --
 
 INSERT INTO `comunicados` (`id`, `usuario_id`, `curso_id`, `titulo`, `conteudo`, `data_criacao`) VALUES
-(15, 25, 3, 'Prezados alunos, seguem os principais avisos para o próximo período:', '📌 Para todas as turmas\r\n\r\nA presença é obrigatória, principalmente nas aulas de laboratório.\r\nCuidem dos equipamentos e não consumam alimentos ou bebidas nos laboratórios.\r\nAcompanhem os avisos pelo Eicamargo.\r\nUsem a internet e as ferramentas de IA com ética, sem plágio ou cópia de projetos.\r\n\r\n💻 1º ano: foco em lógica de programação e algoritmos. Pratiquem um pouco todo dia.\r\n\r\n🚀 2º ano: projetos em equipe com entrega parcial em 02/11 e final em 10/11. Usem o GitHub para montar seu portfólio.\r\n\r\n🎓 3º ano: apresentação final do TCC em 03/12. Fiquem atentos à documentação para a conclusão do curso.\r\n\r\n\r\nDúvidas? Procurem a coordenação às [dia/horário] ou pelo e-mail [e-mail].\r\n\r\nContem comigo! Errar faz parte do aprendizado, e desistir não.\r\n\r\nAtenciosamente,\r\nBruno Cano', '2026-12-01 22:17:35');
+(15, 25, 3, 'Prezados alunos, seguem os principais avisos para o próximo período:', '📌 Para todas as turmas\r\n\r\nA presença é obrigatória, principalmente nas aulas de laboratório.\r\nCuidem dos equipamentos e não consumam alimentos ou bebidas nos laboratórios.\r\nAcompanhem os avisos pelo Eicamargo.\r\nUsem a internet e as ferramentas de IA com ética, sem plágio ou cópia de projetos.\r\n\r\n💻 1º ano: foco em lógica de programação e algoritmos. Pratiquem um pouco todo dia.\r\n\r\n🚀 2º ano: projetos em equipe com entrega parcial em 02/11 e final em 10/11. Usem o GitHub para montar seu portfólio.\r\n\r\n🎓 3º ano: apresentação final do TCC em 03/12. Fiquem atentos à documentação para a conclusão do curso.\r\n\r\n\r\nDúvidas? Procurem a coordenação às [dia/horário] ou pelo e-mail [e-mail].\r\n\r\nContem comigo! Errar faz parte do aprendizado, e desistir não.\r\n\r\nAtenciosamente,\r\nBruno Cano', '2026-12-01 22:17:35'),
+(17, 25, NULL, 'Bem-vindos à plataforma da nossa escola! 🎉', 'Olá, alunos, professores e funcionários!\r\n\r\nSeja bem-vindo(a) à plataforma da nossa comunidade escolar! Este espaço foi pensado para aproximar todos nós, e agora você faz parte dele.\r\n\r\nPara começar, que tal:\r\n\r\nCompletar o seu perfil: adicione uma foto, uma capa e uma biografia para os colegas te conhecerem.\r\nDar uma olhada nos comunicados: é lá que a coordenação e a direção publicam os avisos importantes.\r\nPostar uma sugestão: tem uma ideia para melhorar a escola? Compartilhe, e não esqueça de curtir e comentar as ideias dos colegas.\r\nExplorar as vendas: veja o que os colegas estão oferecendo ou anuncie o seu produto.\r\nMandar uma mensagem: converse com quem você quiser, sem sair da plataforma.\r\n\r\nCombinados da casa: vamos manter o respeito, o bom senso e o foco na nossa comunidade. Conteúdos inadequados podem ser removidos pela coordenação ou pela direção.\r\n\r\nEsta plataforma é um projeto em construção, e a sua opinião faz toda a diferença. Se tiver dúvidas ou ideias para melhorá-la, fale com a coordenação ou use a aba Sugestões.\r\n\r\nQue a gente aproveite bem esse espaço, juntos! 💙\r\n\r\nCoordenação de Análise e Desenvolvimento de Sistemas', '2026-12-02 10:24:13'),
+(18, 25, 3, 'Olá, turmas!', 'A plataforma da nossa escola já está no ar, e como somos o curso que mais entende de sistemas, queremos contar com vocês de um jeito especial.\r\n\r\nO que esperamos de vocês:\r\n\r\n1º ano: explorem a plataforma, façam o cadastro com o código do curso e participem das sugestões. Vocês têm um olhar novo e podem apontar o que ainda dá para melhorar.\r\n2º ano: testem as funcionalidades com atenção. Se encontrarem algum erro ou comportamento estranho, avisem a coordenação com o máximo de detalhes possível: o que vocês estavam fazendo e o que aconteceu.\r\n3º ano: vocês são a referência do curso. Ajudem os colegas mais novos, compartilhem o que aprenderam e usem a plataforma como exemplo de projeto real.\r\n\r\nUma oportunidade para o portfólio:\r\nUma plataforma em uso por toda a escola é um ótimo exemplo de projeto de software: usuários reais, banco de dados, controle de acesso e moderação. Quem tiver ideias de novas funcionalidades ou melhorias pode postar na aba Sugestões, e as mais apoiadas podem virar projetos do curso.\r\n\r\nLembrete importante:\r\nPor conhecerem o sistema melhor que os outros cursos, esperamos que vocês deem o exemplo. Usem a plataforma com respeito, não tentem burlar regras de acesso e avisem a coordenação sobre qualquer falha de segurança que encontrarem, em vez de explorá-la. Publicações inadequadas podem ser removidas pela coordenação ou pela direção.\r\n\r\nBom uso, bons estudos e bom código! 💙\r\n\r\nCoordenação de Análise e Desenvolvimento de Sistemas', '2026-12-02 10:30:06'),
+(20, 26, 11, 'Semana da Alimentação Saudável: participe!', 'Olá, turmas de Nutrição e Dietética! 🍎\r\n\r\nEstá chegando a Semana da Alimentação Saudável, uma ação do nosso curso aberta a toda a escola. Vocês vão mostrar na prática o que aprendem em sala.\r\n\r\nQuando: 03/12\r\nOnde: Etec Professor Camargo Aranha\r\n\r\nO que vamos fazer:\r\n\r\nMesa de degustação: preparações saudáveis feitas pelas turmas, com ingredientes e informações nutricionais à mostra.\r\nDicas rápidas: cartazes e conversas sobre hidratação, lanches equilibrados e leitura de rótulos.\r\nDesafio do lanche: os colegas de outros cursos podem trazer seus lanches para receber dicas de melhorias simples.\r\n\r\nComo participar:\r\n\r\nEscolham em grupo uma preparação e avisem a coordenação até [inserir prazo].\r\nInformem os ingredientes e os possíveis alérgenos (leite, ovo, glúten, amendoim).\r\nNo dia, venham de uniforme completo, com cabelo preso e unhas curtas.\r\nCuidem da higiene no preparo, na conservação e na entrega dos alimentos.\r\n\r\nOutras formas de ajudar: quem preferir pode contribuir com a divulgação, a montagem dos cartazes, a organização do espaço ou o registro de fotos do evento.\r\n\r\nVamos mostrar como alimentação saudável pode ser saborosa e acessível! 💚\r\n\r\nCoordenação de Nutrição e Dietética', '2026-12-02 10:47:23');
 
 -- --------------------------------------------------------
 
@@ -125,7 +128,12 @@ INSERT INTO `curtidas` (`id`, `sugestao_id`, `usuario_id`, `data_curtida`) VALUE
 (14, 103, 23, '2026-12-02 00:32:49'),
 (15, 104, 23, '2026-12-02 00:54:14'),
 (16, 103, 24, '2026-12-02 00:55:46'),
-(17, 105, 23, '2026-12-02 01:06:49');
+(17, 105, 23, '2026-12-02 01:06:49'),
+(19, 106, 25, '2026-12-02 13:35:15'),
+(20, 104, 25, '2026-12-02 13:35:20'),
+(21, 104, 26, '2026-12-02 13:47:48'),
+(22, 106, 26, '2026-12-02 13:47:49'),
+(23, 104, 18, '2026-12-02 13:59:09');
 
 -- --------------------------------------------------------
 
@@ -154,7 +162,8 @@ INSERT INTO `favoritos_vendas` (`id`, `venda_id`, `usuario_id`, `data_criacao`) 
 (12, 27, 18, '2026-11-18 01:48:53'),
 (13, 28, 18, '2026-11-18 01:48:56'),
 (14, 28, 24, '2026-12-02 01:00:56'),
-(16, 35, 24, '2026-12-02 01:01:00');
+(16, 35, 24, '2026-12-02 01:01:00'),
+(18, 28, 25, '2026-12-02 13:35:29');
 
 -- --------------------------------------------------------
 
@@ -180,8 +189,9 @@ INSERT INTO `mensagens` (`id`, `remetente_id`, `destinatario_id`, `mensagem`, `a
 (32, 18, 19, 'oi', NULL, '2026-11-04 00:59:54', 0),
 (33, 22, 18, 'Oie', NULL, '2026-11-18 01:31:42', 1),
 (34, 18, 22, 'Olá! Gostaria de reservar o item: Brigadeiro Tradicional', NULL, '2026-11-18 01:48:45', 0),
-(35, 24, 18, 'Olá! Gostaria de reservar o item: Torta de Limão Individual', NULL, '2026-12-02 00:58:56', 0),
-(36, 24, 19, 'Olá, gostaria de conversar com o senhor sobre aquele incidente que ocorreu durante as aulas.', NULL, '2026-12-02 01:02:49', 0);
+(35, 24, 18, 'Olá! Gostaria de reservar o item: Torta de Limão Individual', NULL, '2026-12-02 00:58:56', 1),
+(36, 24, 19, 'Olá, gostaria de conversar com o senhor sobre aquele incidente que ocorreu durante as aulas.', NULL, '2026-12-02 01:02:49', 0),
+(38, 18, 24, 'Reservado! Pode vir buscar no horário do intervalo. ❤️', NULL, '2026-12-02 14:04:39', 0);
 
 -- --------------------------------------------------------
 
@@ -208,9 +218,9 @@ INSERT INTO `sugestoes` (`id`, `descricao`, `data_criacao`, `nome`, `usuario`, `
 (97, 'Minha sugestão é criar mais espaços de convivência na escola, com bancos, mesas e lugares para os alunos descansarem durante o intervalo. Acho que isso deixaria a escola mais confortável e agradável para todos.', '2026-09-01 21:29:06', 'Você', '@usuario', 3, 6),
 (101, 'acho que a entrada na escola devia ser a partir das 9h', '2026-09-17 08:05:28', 'Você', '@usuario', 0, 14),
 (103, 'Faltam mais tomadas e mesas nas áreas comuns e no pátio para quem chega mais cedo ou precisa ficar na escola entre um turno e outro para estudar e fazer trabalhos em grupo.', '2026-11-17 22:25:24', 'Você', '@usuario', 3, 18),
-(104, 'Poderíamos ter mais visitas técnicas, palestras com profissionais da área e workshops práticos para conectar melhor a teoria das aulas com o que o mercado realmente exige hoje.', '2026-11-17 22:26:58', 'Você', '@usuario', 1, 22),
+(104, 'Poderíamos ter mais visitas técnicas, palestras com profissionais da área e workshops práticos para conectar melhor a teoria das aulas com o que o mercado realmente exige hoje.', '2026-11-17 22:26:58', 'Você', '@usuario', 4, 22),
 (105, 'Menos peso nas mochilas! Armários para guardar material e mais uso de livros digitais ajudam a cuidar da coluna dos estudantes 🙃', '2026-12-01 21:53:52', 'Você', '@usuario', 1, 23),
-(106, 'Feiras de ciências, mostras culturais e saraus que valorizem o talento dos alunos. Todo mundo tem algo para mostrar! 🧪🥼', '2026-12-01 22:04:06', 'Você', '@usuario', 0, 24);
+(106, 'Feiras de ciências, mostras culturais e saraus que valorizem o talento dos alunos. Todo mundo tem algo para mostrar! 🧪🥼', '2026-12-01 22:04:06', 'Você', '@usuario', 2, 24);
 
 -- --------------------------------------------------------
 
@@ -241,10 +251,11 @@ CREATE TABLE `usuarios` (
 INSERT INTO `usuarios` (`id`, `nome`, `email`, `senha`, `data_criacao`, `foto_perfil`, `biografia`, `ano`, `curso`, `funcao`, `foto_capa`, `tipo`, `curso_id`) VALUES
 (18, 'Bruna de Mello', 'bruna@aluno.cps.sp.gov.br', '$2y$10$4cXkQZou2bTJcE3kZQkOa.N1ITBUKE2hTTS.3zgra9OQt/WpCOOPu', '2026-11-04 00:01:43', 'perfil_6aea76cee55501.75373739.jpeg', '', 3, 'Analise e Desenvolvimento de Sistemas', NULL, 'capa_6aea76cee63032.63165704.jpg', 'aluno', 3),
 (19, 'Davi Afonso', 'daviafonso@cps.sp.gov.br', '$2y$10$ukJm/lNgc0o44PEXRQmjJOdwQHA5SHIsA0iNtWqkG7t7VeLiBjcNK', '2026-11-04 00:45:20', 'perfil_6afcef1c506c97.04735577.png', '', NULL, NULL, 'Diretor', 'capa_6afcef6c2dddc6.18004469.jpg', 'diretor', 4),
-(22, 'David Melquiades', 'melquiades@aluno.cps.sp.gov.br', '$2y$10$jffdZsAHoR9QG1IF8Wdsq.5Ak5yduzt5g.gdvkobk4Im7OGgjk3iO', '2026-11-18 01:26:12', 'perfil_6afcffa316d482.77959596.jpg', '', 3, 'Analise e Desenvolvimento de Sistemas', NULL, 'capa_6afcffa3196cd6.33954939.jpg', 'aluno', 3),
+(22, 'David Melquiades', 'melquiades@aluno.cps.sp.gov.br', '$2y$10$jffdZsAHoR9QG1IF8Wdsq.5Ak5yduzt5g.gdvkobk4Im7OGgjk3iO', '2026-11-18 01:26:12', 'perfil_6b1022efdff4f0.65381103.jpg', '', 3, 'Analise e Desenvolvimento de Sistemas', NULL, 'capa_6afcffa3196cd6.33954939.jpg', 'aluno', 3),
 (23, 'Sophia', 'sophia@aluno.cps.sp.gov.br', '$2y$10$WUw4bgn3Ot9pe3O9xppqR.cAxcOVVrBuusYxxNtt87CsapwiuJcc.', '2026-12-02 00:32:07', 'perfil_6b0f6ef2df7f04.80767118.jpg', '', 3, 'Nutrição e Dietética', NULL, 'capa_6b0f689564ae55.82910965.jpg', 'aluno', 11),
 (24, 'Gabriela', 'gabriela@aluno.cps.sp.gov.br', '$2y$10$zjhajswOcl9YJZlNzaU/guNjG6CsBxqHnnYP6UCAbTNB4iHNzJ9bW', '2026-12-02 00:55:15', 'perfil_6b0f6d05ab34c7.59083746.jpg', '', 2, 'Administração', NULL, 'capa_6b0f6d05aca0d9.22270045.jpg', 'aluno', 1),
-(25, 'Bruno Cano', 'brunocano@cps.sp.gov.br', '$2y$10$8DdPQJOzyimcDV4LdGV3sOmTMXPY407PSjd4n7iqGCxIvhzA54UWa', '2026-12-02 01:08:11', 'perfil_6b0f706f37fac8.43359305.jpg', '', NULL, NULL, 'Coordenador de Analises e Desenvolvimento de Sistemas', 'capa_6b0f706f3a7069.31853374.jpg', 'coordenador', 3);
+(25, 'Bruno Cano', 'brunocano@cps.sp.gov.br', '$2y$10$8DdPQJOzyimcDV4LdGV3sOmTMXPY407PSjd4n7iqGCxIvhzA54UWa', '2026-12-02 01:08:11', 'perfil_6b0f706f37fac8.43359305.jpg', '', NULL, NULL, 'Coordenador de Analises e Desenvolvimento de Sistemas', 'capa_6b0f706f3a7069.31853374.jpg', 'coordenador', 3),
+(26, 'Milton', 'milton@cps.sp.gov.br', '$2y$10$BGVJxLruS4NloA7U1gmhGuyNXjjbURToX0GQSSQ4LUmkoNM.BmOvS', '2026-12-02 13:36:30', 'perfil_6b10209283a9e4.42059524.jpg', '', NULL, NULL, 'Coordenador de Nutrição e Dietética', 'capa_6b10209284d780.17462606.jpg', 'coordenador', 11);
 
 -- --------------------------------------------------------
 
@@ -358,31 +369,31 @@ ALTER TABLE `comentarios`
 -- AUTO_INCREMENT de tabela `comunicados`
 --
 ALTER TABLE `comunicados`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
 
 --
 -- AUTO_INCREMENT de tabela `cursos`
 --
 ALTER TABLE `cursos`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=38;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
 
 --
 -- AUTO_INCREMENT de tabela `curtidas`
 --
 ALTER TABLE `curtidas`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=19;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24;
 
 --
 -- AUTO_INCREMENT de tabela `favoritos_vendas`
 --
 ALTER TABLE `favoritos_vendas`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
 
 --
 -- AUTO_INCREMENT de tabela `mensagens`
 --
 ALTER TABLE `mensagens`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=39;
 
 --
 -- AUTO_INCREMENT de tabela `sugestoes`
@@ -394,7 +405,7 @@ ALTER TABLE `sugestoes`
 -- AUTO_INCREMENT de tabela `usuarios`
 --
 ALTER TABLE `usuarios`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=27;
 
 --
 -- AUTO_INCREMENT de tabela `vendas`

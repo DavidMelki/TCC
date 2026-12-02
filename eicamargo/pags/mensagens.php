@@ -10,6 +10,7 @@
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/emoji-mart@5.6.0/dist/browser.js"></script>
 
     <!-- CSS Externo -->
     <link rel="stylesheet" href="../css/mensagens.css">
@@ -130,13 +131,7 @@
                 <div class="enviar" id="boxEnviar" style="visibility: hidden; position: relative;">
                     <!-- Picker de Emoji simples -->
                     <div id="emojiPicker" class="emoji-picker-container"
-                        style="display: none; position: absolute; bottom: 50px; left: 10px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 8px; gap: 8px;">
-                        <span style="cursor: pointer; font-size: 20px;">😀</span>
-                        <span style="cursor: pointer; font-size: 20px;">😂</span>
-                        <span style="cursor: pointer; font-size: 20px;">❤️</span>
-                        <span style="cursor: pointer; font-size: 20px;">👍</span>
-                        <span style="cursor: pointer; font-size: 20px;">🔥</span>
-                        <span style="cursor: pointer; font-size: 20px;">🎉</span>
+                        style="display: none; position: absolute; bottom: 50px; left: 10px; z-index: 50;">
                     </div>
 
                     <i class="bi bi-emoji-smile" id="btnEmoji" style="cursor: pointer;"></i>
@@ -154,6 +149,9 @@
 
     <!-- Script principal de mensagens -->
     <script src="../js/jsmensagens/mensagens.js?v=<?php echo time(); ?>"></script>
+    <script src="../js/jsmensagens/mensagens.js?v=<?php echo time(); ?>"></script>
+    <script src="../js/jsmensagens/emoji-mensagens.js?v=<?php echo time(); ?>"></script>
+    <script src="../js/rodape-perfil.js"></script>
     <script src="../js/rodape-perfil.js"></script>
 </body>
 

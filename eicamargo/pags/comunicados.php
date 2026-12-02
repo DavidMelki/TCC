@@ -1,10 +1,12 @@
 <?php
 include '../php/sessao.php';
 include '../php/conexao.php';
+include_once '../php/moderador.php';
+$podeModerar = ehModerador($pdo, $_SESSION['usuario_id'] ?? 0);
 
 // Busca apenas comunicados GERAIS (curso_id é NULO)
 $stmt = $pdo->prepare("
-    SELECT c.*, u.nome AS autor_nome 
+    SELECT c.*, u.nome AS autor_nome, u.foto_perfil AS autor_foto
     FROM comunicados c
     INNER JOIN usuarios u ON c.usuario_id = u.id
     WHERE c.curso_id IS NULL
@@ -97,13 +99,23 @@ $comunicados = $stmt->fetchAll(PDO::FETCH_ASSOC);
                             </p>
 
                             <div class="card-comunicado-footer">
-                                <div class="autor-info">
-                                    <span class="avatar-mini"></span>
+                                <a class="autor-info" href="perfil.php?id=<?php echo (int) $item['usuario_id']; ?>"
+                                    title="Ver perfil" style="text-decoration: none; color: inherit;">
+                                    <span class="avatar-mini"
+                                        style="background-image: url('../uploads/<?php echo !empty($item['autor_foto']) ? htmlspecialchars($item['autor_foto']) : 'default.png'; ?>'); background-size: cover; background-position: center;"></span>
                                     <span
                                         class="autor-nome"><?php echo htmlspecialchars($item['autor_nome'] ?? $item['nome'] ?? 'ETEC'); ?></span>
                                     <span class="autor-divisor">•</span>
                                     <span class="autor-tag"><i class="bi bi-megaphone"></i> Geral</span>
-                                </div>
+                                </a>
+
+                                <?php if ($podeModerar || (int) $item['usuario_id'] === (int) $_SESSION['usuario_id']): ?>
+                                    <button type="button" class="btn-apagar-comunicado" data-id="<?php echo (int) $item['id']; ?>"
+                                        title="Apagar comunicado"
+                                        style="margin-left:auto; background:none; border:none; color:#8c8c8c; cursor:pointer; font-size:16px;">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                <?php endif; ?>
                             </div>
                         </div>
                     <?php endforeach; ?>
@@ -122,6 +134,7 @@ $comunicados = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
     </div>
 
+    <script src="../js/jscomunicados/apagar.js"></script>
     <script src="../js/jscomunicados/comunicados.js"></script>
     <script src="../js/rodape-perfil.js"></script>
 </body>
