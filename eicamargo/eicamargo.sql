@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Tempo de geração: 18/11/2026 às 02:54
+-- Tempo de geração: 02/12/2026 às 02:24
 -- Versão do servidor: 10.4.32-MariaDB
 -- Versão do PHP: 8.2.12
 
@@ -61,6 +61,13 @@ CREATE TABLE `comunicados` (
   `data_criacao` datetime DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+--
+-- Despejando dados para a tabela `comunicados`
+--
+
+INSERT INTO `comunicados` (`id`, `usuario_id`, `curso_id`, `titulo`, `conteudo`, `data_criacao`) VALUES
+(15, 25, 3, 'Prezados alunos, seguem os principais avisos para o próximo período:', '📌 Para todas as turmas\r\n\r\nA presença é obrigatória, principalmente nas aulas de laboratório.\r\nCuidem dos equipamentos e não consumam alimentos ou bebidas nos laboratórios.\r\nAcompanhem os avisos pelo Eicamargo.\r\nUsem a internet e as ferramentas de IA com ética, sem plágio ou cópia de projetos.\r\n\r\n💻 1º ano: foco em lógica de programação e algoritmos. Pratiquem um pouco todo dia.\r\n\r\n🚀 2º ano: projetos em equipe com entrega parcial em 02/11 e final em 10/11. Usem o GitHub para montar seu portfólio.\r\n\r\n🎓 3º ano: apresentação final do TCC em 03/12. Fiquem atentos à documentação para a conclusão do curso.\r\n\r\n\r\nDúvidas? Procurem a coordenação às [dia/horário] ou pelo e-mail [e-mail].\r\n\r\nContem comigo! Errar faz parte do aprendizado, e desistir não.\r\n\r\nAtenciosamente,\r\nBruno Cano', '2026-12-01 22:17:35');
+
 -- --------------------------------------------------------
 
 --
@@ -114,7 +121,11 @@ INSERT INTO `curtidas` (`id`, `sugestao_id`, `usuario_id`, `data_curtida`) VALUE
 (6, 97, 7, '2026-10-29 11:33:32'),
 (7, 97, 16, '2026-10-29 11:34:04'),
 (11, 97, 17, '2026-10-29 11:59:05'),
-(12, 103, 18, '2026-11-18 01:43:59');
+(12, 103, 18, '2026-11-18 01:43:59'),
+(14, 103, 23, '2026-12-02 00:32:49'),
+(15, 104, 23, '2026-12-02 00:54:14'),
+(16, 103, 24, '2026-12-02 00:55:46'),
+(17, 105, 23, '2026-12-02 01:06:49');
 
 -- --------------------------------------------------------
 
@@ -141,7 +152,9 @@ INSERT INTO `favoritos_vendas` (`id`, `venda_id`, `usuario_id`, `data_criacao`) 
 (10, 16, 17, '2026-10-29 11:58:13'),
 (11, 27, 22, '2026-11-18 01:41:06'),
 (12, 27, 18, '2026-11-18 01:48:53'),
-(13, 28, 18, '2026-11-18 01:48:56');
+(13, 28, 18, '2026-11-18 01:48:56'),
+(14, 28, 24, '2026-12-02 01:00:56'),
+(16, 35, 24, '2026-12-02 01:01:00');
 
 -- --------------------------------------------------------
 
@@ -166,7 +179,9 @@ CREATE TABLE `mensagens` (
 INSERT INTO `mensagens` (`id`, `remetente_id`, `destinatario_id`, `mensagem`, `anexo`, `data_envio`, `lida`) VALUES
 (32, 18, 19, 'oi', NULL, '2026-11-04 00:59:54', 0),
 (33, 22, 18, 'Oie', NULL, '2026-11-18 01:31:42', 1),
-(34, 18, 22, 'Olá! Gostaria de reservar o item: Brigadeiro Tradicional', NULL, '2026-11-18 01:48:45', 0);
+(34, 18, 22, 'Olá! Gostaria de reservar o item: Brigadeiro Tradicional', NULL, '2026-11-18 01:48:45', 0),
+(35, 24, 18, 'Olá! Gostaria de reservar o item: Torta de Limão Individual', NULL, '2026-12-02 00:58:56', 0),
+(36, 24, 19, 'Olá, gostaria de conversar com o senhor sobre aquele incidente que ocorreu durante as aulas.', NULL, '2026-12-02 01:02:49', 0);
 
 -- --------------------------------------------------------
 
@@ -192,8 +207,10 @@ INSERT INTO `sugestoes` (`id`, `descricao`, `data_criacao`, `nome`, `usuario`, `
 (96, 'Sugiro que...', '2026-08-27 08:00:23', 'Você', '@usuario', 0, 5),
 (97, 'Minha sugestão é criar mais espaços de convivência na escola, com bancos, mesas e lugares para os alunos descansarem durante o intervalo. Acho que isso deixaria a escola mais confortável e agradável para todos.', '2026-09-01 21:29:06', 'Você', '@usuario', 3, 6),
 (101, 'acho que a entrada na escola devia ser a partir das 9h', '2026-09-17 08:05:28', 'Você', '@usuario', 0, 14),
-(103, 'Faltam mais tomadas e mesas nas áreas comuns e no pátio para quem chega mais cedo ou precisa ficar na escola entre um turno e outro para estudar e fazer trabalhos em grupo.', '2026-11-17 22:25:24', 'Você', '@usuario', 1, 18),
-(104, 'Poderíamos ter mais visitas técnicas, palestras com profissionais da área e workshops práticos para conectar melhor a teoria das aulas com o que o mercado realmente exige hoje.', '2026-11-17 22:26:58', 'Você', '@usuario', 0, 22);
+(103, 'Faltam mais tomadas e mesas nas áreas comuns e no pátio para quem chega mais cedo ou precisa ficar na escola entre um turno e outro para estudar e fazer trabalhos em grupo.', '2026-11-17 22:25:24', 'Você', '@usuario', 3, 18),
+(104, 'Poderíamos ter mais visitas técnicas, palestras com profissionais da área e workshops práticos para conectar melhor a teoria das aulas com o que o mercado realmente exige hoje.', '2026-11-17 22:26:58', 'Você', '@usuario', 1, 22),
+(105, 'Menos peso nas mochilas! Armários para guardar material e mais uso de livros digitais ajudam a cuidar da coluna dos estudantes 🙃', '2026-12-01 21:53:52', 'Você', '@usuario', 1, 23),
+(106, 'Feiras de ciências, mostras culturais e saraus que valorizem o talento dos alunos. Todo mundo tem algo para mostrar! 🧪🥼', '2026-12-01 22:04:06', 'Você', '@usuario', 0, 24);
 
 -- --------------------------------------------------------
 
@@ -224,7 +241,10 @@ CREATE TABLE `usuarios` (
 INSERT INTO `usuarios` (`id`, `nome`, `email`, `senha`, `data_criacao`, `foto_perfil`, `biografia`, `ano`, `curso`, `funcao`, `foto_capa`, `tipo`, `curso_id`) VALUES
 (18, 'Bruna de Mello', 'bruna@aluno.cps.sp.gov.br', '$2y$10$4cXkQZou2bTJcE3kZQkOa.N1ITBUKE2hTTS.3zgra9OQt/WpCOOPu', '2026-11-04 00:01:43', 'perfil_6aea76cee55501.75373739.jpeg', '', 3, 'Analise e Desenvolvimento de Sistemas', NULL, 'capa_6aea76cee63032.63165704.jpg', 'aluno', 3),
 (19, 'Davi Afonso', 'daviafonso@cps.sp.gov.br', '$2y$10$ukJm/lNgc0o44PEXRQmjJOdwQHA5SHIsA0iNtWqkG7t7VeLiBjcNK', '2026-11-04 00:45:20', 'perfil_6afcef1c506c97.04735577.png', '', NULL, NULL, 'Diretor', 'capa_6afcef6c2dddc6.18004469.jpg', 'diretor', 4),
-(22, 'David Melquiades', 'melquiades@aluno.cps.sp.gov.br', '$2y$10$jffdZsAHoR9QG1IF8Wdsq.5Ak5yduzt5g.gdvkobk4Im7OGgjk3iO', '2026-11-18 01:26:12', 'perfil_6afcffa316d482.77959596.jpg', '', 3, 'Analise e Desenvolvimento de Sistemas', NULL, 'capa_6afcffa3196cd6.33954939.jpg', 'aluno', 3);
+(22, 'David Melquiades', 'melquiades@aluno.cps.sp.gov.br', '$2y$10$jffdZsAHoR9QG1IF8Wdsq.5Ak5yduzt5g.gdvkobk4Im7OGgjk3iO', '2026-11-18 01:26:12', 'perfil_6afcffa316d482.77959596.jpg', '', 3, 'Analise e Desenvolvimento de Sistemas', NULL, 'capa_6afcffa3196cd6.33954939.jpg', 'aluno', 3),
+(23, 'Sophia', 'sophia@aluno.cps.sp.gov.br', '$2y$10$WUw4bgn3Ot9pe3O9xppqR.cAxcOVVrBuusYxxNtt87CsapwiuJcc.', '2026-12-02 00:32:07', 'perfil_6b0f6ef2df7f04.80767118.jpg', '', 3, 'Nutrição e Dietética', NULL, 'capa_6b0f689564ae55.82910965.jpg', 'aluno', 11),
+(24, 'Gabriela', 'gabriela@aluno.cps.sp.gov.br', '$2y$10$zjhajswOcl9YJZlNzaU/guNjG6CsBxqHnnYP6UCAbTNB4iHNzJ9bW', '2026-12-02 00:55:15', 'perfil_6b0f6d05ab34c7.59083746.jpg', '', 2, 'Administração', NULL, 'capa_6b0f6d05aca0d9.22270045.jpg', 'aluno', 1),
+(25, 'Bruno Cano', 'brunocano@cps.sp.gov.br', '$2y$10$8DdPQJOzyimcDV4LdGV3sOmTMXPY407PSjd4n7iqGCxIvhzA54UWa', '2026-12-02 01:08:11', 'perfil_6b0f706f37fac8.43359305.jpg', '', NULL, NULL, 'Coordenador de Analises e Desenvolvimento de Sistemas', 'capa_6b0f706f3a7069.31853374.jpg', 'coordenador', 3);
 
 -- --------------------------------------------------------
 
@@ -250,7 +270,9 @@ CREATE TABLE `vendas` (
 INSERT INTO `vendas` (`id`, `usuario_id`, `titulo`, `preco`, `local`, `legenda`, `midia`, `data_criacao`) VALUES
 (25, 22, 'Sanduíche Quente', 'R$ 12,00', 'primeiro andar', 'Delicioso sanduíche prensado com pão de forma dourado, recheado com muito queijo derretido, presunto, tomate fresco e alface crocante, acompanhado de batatas rústicas temperadas. Perfeito para o lanche do recreio!', '../uploads/venda_6afd0149117a37.40518478.webp', '2026-11-17 22:37:13'),
 (27, 22, 'Brigadeiro Tradicional', 'R$ 4,00', 'primeiro andar', 'Delicioso brigadeiro caseiro de chocolate bem cremoso, coberto com bastante granulado e feito com muito carinho para adoçar o seu intervalo na escola!', '../uploads/venda_6afd022d1372b1.23014625.webp', '2026-11-17 22:41:01'),
-(28, 18, 'Torta de Limão Individual', 'R$ 8,00', 'patio', 'Deliciosa torta artesanal com merengue tostado! Feito com carinho', '../uploads/venda_6afd03e32a5e16.97651257.webp', '2026-11-17 22:48:19');
+(28, 18, 'Torta de Limão Individual', 'R$ 8,00', 'patio', 'Deliciosa torta artesanal com merengue tostado! Feito com carinho', '../uploads/venda_6afd03e32a5e16.97651257.webp', '2026-11-17 22:48:19'),
+(35, 23, 'Morango do Amor', 'R$ 6,00', '1º andar', 'Morango fresquinho com cobertura crocante e brilhante, recheado com creme de ninho. 🍓✨ Casquinha que estala na primeira mordida e recheio cremoso por dentro. Feito hoje, unidades limitadas. Garanta o seu antes que acabe!', '../uploads/venda_6b0f6b88a1d5e0.88829719.jpg', '2026-12-01 21:51:20'),
+(36, 24, 'Brownie Artesanal de Chocolate', 'R$ 7,00', '1º andar', 'Brownie artesanal com casquinha crocante e craquelada por fora e interior macio e úmido. 🍫 Feito com chocolate de verdade, bem intenso e na medida certa de doce. Feito hoje, fresquinho! Garanta o seu pedaço antes que acabe.', '../uploads/venda_6b0f6d905fc0e3.71755522.jpg', '2026-12-01 22:00:00');
 
 --
 -- Índices para tabelas despejadas
@@ -336,49 +358,49 @@ ALTER TABLE `comentarios`
 -- AUTO_INCREMENT de tabela `comunicados`
 --
 ALTER TABLE `comunicados`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
 -- AUTO_INCREMENT de tabela `cursos`
 --
 ALTER TABLE `cursos`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=38;
 
 --
 -- AUTO_INCREMENT de tabela `curtidas`
 --
 ALTER TABLE `curtidas`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=19;
 
 --
 -- AUTO_INCREMENT de tabela `favoritos_vendas`
 --
 ALTER TABLE `favoritos_vendas`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
 
 --
 -- AUTO_INCREMENT de tabela `mensagens`
 --
 ALTER TABLE `mensagens`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=35;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
 
 --
 -- AUTO_INCREMENT de tabela `sugestoes`
 --
 ALTER TABLE `sugestoes`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=105;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=107;
 
 --
 -- AUTO_INCREMENT de tabela `usuarios`
 --
 ALTER TABLE `usuarios`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
 
 --
 -- AUTO_INCREMENT de tabela `vendas`
 --
 ALTER TABLE `vendas`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=29;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
 
 --
 -- Restrições para tabelas despejadas
