@@ -650,3 +650,11 @@ ul {
     color: #ffffff !important;
 }
 
+.avatar-post {
+    flex-shrink: 0;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

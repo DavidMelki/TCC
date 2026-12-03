@@ -58,14 +58,14 @@
                 </li>
 
                 <li>
-                    <a href="mensagens.php" class="nav-item">
-                        <i class="fa-regular fa-envelope"></i> Mensagens
+                    <a href="curso.php" class="nav-item">
+                        <i class="fa-solid fa-graduation-cap"></i> Curso
                     </a>
                 </li>
 
                 <li>
-                    <a href="curso.php" class="nav-item">
-                        <i class="fa-solid fa-graduation-cap"></i> Curso
+                    <a href="mensagens.php" class="nav-item">
+                        <i class="fa-regular fa-envelope"></i> Mensagens
                     </a>
                 </li>
 
@@ -84,10 +84,13 @@
             <!-- Rodapé da Sidebar Dinâmico -->
             <div class="profile-footer">
                 <div class="profile-info">
-                    <div class="avatar" style="background-image: url('../uploads/<?php echo !empty($usuarioLogado['foto_perfil']) ? htmlspecialchars($usuarioLogado['foto_perfil']) : 'default.png'; ?>'); background-size: cover; background-position: center;"></div>
+                    <div class="avatar"
+                        style="background-image: url('../uploads/<?php echo !empty($usuarioLogado['foto_perfil']) ? htmlspecialchars($usuarioLogado['foto_perfil']) : 'default.png'; ?>'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="dados">
                         <span class="nome"><?php echo htmlspecialchars($usuarioLogado['nome']); ?></span>
-                        <span class="usuario">@<?php echo strtolower(str_replace(' ', '', $usuarioLogado['nome'])); ?></span>
+                        <span
+                            class="usuario">@<?php echo strtolower(str_replace(' ', '', $usuarioLogado['nome'])); ?></span>
                     </div>
                 </div>
                 <i class="bi bi-three-dots"></i>
@@ -134,7 +137,7 @@
          SCRIPTS E LÓGICA JAVASCRIPT
          ========================================================= -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    
+
     <script src="../js/jssugestoes/sugestoes.js?v=<?php echo time(); ?>"></script>
 
     <script src="../js/rodape-perfil.js"></script>

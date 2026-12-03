@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <script src="https://cdn.jsdelivr.net/npm/emoji-mart@5.6.0/dist/browser.js"></script>
+    <link rel="stylesheet" href="../css/swal-padrao.css?v=<?php echo time(); ?>">
 
     <!-- CSS Externo -->
     <link rel="stylesheet" href="../css/mensagens.css">
@@ -47,15 +48,15 @@
                     </a>
                 </li>
 
-                <li class="nav-item active">
-                    <a href="mensagens.php" id="link">
-                        <i class="fa-regular fa-envelope"></i> Mensagens
-                    </a>
-                </li>
-
                 <li class="nav-item">
                     <a href="curso.php" id="link">
                         <i class="fa-solid fa-graduation-cap"></i> Curso
+                    </a>
+                </li>
+
+                <li class="nav-item active">
+                    <a href="mensagens.php" id="link">
+                        <i class="fa-regular fa-envelope"></i> Mensagens
                     </a>
                 </li>
 
@@ -149,10 +150,9 @@
 
     <!-- Script principal de mensagens -->
     <script src="../js/jsmensagens/mensagens.js?v=<?php echo time(); ?>"></script>
-    <script src="../js/jsmensagens/mensagens.js?v=<?php echo time(); ?>"></script>
     <script src="../js/jsmensagens/emoji-mensagens.js?v=<?php echo time(); ?>"></script>
     <script src="../js/rodape-perfil.js"></script>
-    <script src="../js/rodape-perfil.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </body>
 
-</html>
+</html> 

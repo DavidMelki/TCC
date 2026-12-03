@@ -76,9 +76,9 @@ $comunicadosCurso = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <li><a href="sugestoes.php" class="nav-item"><i class="bi bi-lightbulb-fill"></i> Sugestões</a></li>
                 <li><a href="vendas.php" class="nav-item"><i class="fa-solid fa-cart-shopping"></i> Reservas</a></li>
                 <li><a href="comunicados.php" class="nav-item"><i class="fa-solid fa-bullhorn"></i> Comunicados</a></li>
-                <li><a href="mensagens.php" class="nav-item"><i class="fa-regular fa-envelope"></i> Mensagens</a></li>
                 <li><a href="curso.php" class="nav-item active"><i class="fa-solid fa-graduation-cap"></i> Curso</a>
                 </li>
+                <li><a href="mensagens.php" class="nav-item"><i class="fa-regular fa-envelope"></i> Mensagens</a></li>
                 <li><a href="perfil.php" class="nav-item"><i class="fa-regular fa-user"></i> Perfil</a></li>
             </ul>
 

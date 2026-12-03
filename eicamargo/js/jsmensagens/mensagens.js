@@ -224,15 +224,8 @@ async function abrirChat(id, nome, foto) {
     if (chatAvatar) {
         chatAvatar.style.backgroundImage = `url('${foto}')`;
         chatAvatar.style.backgroundSize = 'cover';
-    }
-
-    const usuarioChat = document.querySelector('.usuario-chat');
-    if (usuarioChat) {
-        usuarioChat.style.cursor = 'pointer';
-        usuarioChat.title = 'Ver perfil';
-        usuarioChat.onclick = () => {
-            window.location.href = `perfil.php?id=${id}`;
-        };
+        chatAvatar.style.backgroundPosition = 'center';
+        chatAvatar.style.backgroundRepeat = 'no-repeat';
     }
 
     const containerMsg = document.getElementById('containerMensagens');
@@ -302,7 +295,18 @@ function toggleMenuMsg(event, idMensagem) {
 }
 
 async function apagarMensagem(idMensagem, elementoBotao) {
-    if (!confirm("Deseja apagar esta mensagem?")) return;
+    const confirmacao = await Swal.fire({
+        title: 'Tem certeza?',
+        text: 'Esta mensagem será excluída permanentemente!',
+        icon: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#e63946',
+        cancelButtonColor: '#6c757d',
+        confirmButtonText: 'Sim, excluir!',
+        cancelButtonText: 'Cancelar'
+    });
+
+    if (!confirmacao.isConfirmed) return;
 
     const formData = new FormData();
     formData.append('mensagem_id', idMensagem);
@@ -319,7 +323,7 @@ async function apagarMensagem(idMensagem, elementoBotao) {
             if (divMensagem) divMensagem.remove();
             carregarConversas('', false);
         } else {
-            alert(data.message || 'Erro ao apagar mensagem.');
+            Swal.fire('Erro', data.message || 'Erro ao apagar mensagem.', 'error');
         }
     } catch (e) {
         console.error('Erro ao apagar mensagem:', e);
@@ -403,6 +407,5 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
     } catch (e) {
         console.error('Erro ao abrir conversa do vendedor:', e);
-        alert('Não foi possível abrir a conversa: ' + e.message);
     }
-});
+})

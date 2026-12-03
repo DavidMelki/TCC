@@ -49,14 +49,14 @@
                 </li>
 
                 <li class="nav-item">
-                    <a href="mensagens.php" id="link">
-                        <i class="fa-regular fa-envelope"></i> Mensagens
+                    <a href="curso.php" id="link">
+                        <i class="fa-solid fa-graduation-cap"></i> Curso
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a href="curso.php" id="link">
-                        <i class="fa-solid fa-graduation-cap"></i> Curso
+                    <a href="mensagens.php" id="link">
+                        <i class="fa-regular fa-envelope"></i> Mensagens
                     </a>
                 </li>
 
